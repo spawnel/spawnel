@@ -3,7 +3,7 @@
 
 <details>
   <summary>┣[꓆꓆I꓆꓆I꓆꓆]═─</summary>
-𑣲 <a href="https://github.com/recaII"><img src="https://img.shields.io/badge/ruka-111111?style=flat&color=222222" alt="ruka" align="middle" height="20"></a> ...
+𑣲 <a href="https://github.com/recaII"><img src="https://img.shields.io/badge/ruka-111111?style=flat&color=222222" alt="ruka" align="middle" height="20"></a> ... my bff
   
  <a href="https://github.com/acherswan"><img src="https://img.shields.io/badge/mei-111111?style=flat&color=222222" alt="mei" align="middle" height="20"></a> <a href="https://github.com/yeorido"><img src="https://img.shields.io/badge/xin-111111?style=flat&color=222222" alt="xin" align="middle" height="20"></a> <a href="https://github.com/maenow"><img src="https://img.shields.io/badge/mae-111111?style=flat&color=222222" alt="mae" align="middle" height="20"></a> ...
 
