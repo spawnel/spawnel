@@ -9,3 +9,6 @@
 
 others unlisted lol
 </details>
+
+<img width="986" height="200" alt="image" src="https://github.com/user-attachments/assets/7d7e3e99-a163-4135-af1c-210cf92f06f0" />
+
