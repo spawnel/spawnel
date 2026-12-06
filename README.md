@@ -1,5 +1,5 @@
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=spawnel&label=%E2%9C%9A&labelColor=%23132136&countColor=%23b30600&style=plastic)　[![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif+Italic&size=14&pause=5&delay=300&color=8C0000A0&width=550&height=15&lines=weapons+don't+have+feelings%2C;i+do.)](https://git.io/typing-svg)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=spawnel&label=%E2%9C%9A&labelColor=%23132136&countColor=%23b30600&style=plastic)
 
 <details>
   <summary>┣[꓆꓆I꓆꓆I꓆꓆]═─</summary>
