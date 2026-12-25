@@ -11,10 +11,3 @@
 
 others unlisted lol
 </details>
-
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/5af05c4d-4204-4f9a-9955-9460d8d4ee1d" />
-
-
-hi lol! no clue who else would send this aside from a rlly weird group of friends... thanks for caring so much about me to leave this on my tree~ i care so much about you too, i hope you get over that habit of yours and recover <3 
-
-idk why you of all people is the one telling me to grow up when youre pettily all up in my business instead of minding your own
